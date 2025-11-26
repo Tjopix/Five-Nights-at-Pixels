@@ -43,5 +43,4 @@ Check out our Patreon for exclusive updates and content
 📥 Download the map, dive into the RP adventure, and leave your feedback! Stay tuned for ongoing updates.
 
 YOU NEED HELP?
-
 DISCORD
